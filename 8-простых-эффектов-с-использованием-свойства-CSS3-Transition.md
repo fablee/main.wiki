@@ -1,7 +1,7 @@
 Подготовка
 Все далее описанные анимационные эффекты выполнены на блоке DIV. Итак, для начала опишем базовые свойства для блока:
 
-* .experiment
+* `.experiment`
 * {
 *     width:400px;
 *     height:200px;
@@ -202,13 +202,13 @@ CSS3 Transform имеют целый ряд различных варианто�
 
 Эта анимация просто перемещает элемент влево и вправо:
 
-*   .swing:hover`
-*   {`
-*       -webkit-animation: swing 1s ease;`
-*       animation: swing 1s ease;`
-*       -webkit-animation-iteration-count: 1;`
-*       animation-iteration-count: 1;`
-*   }`
+*   `.swing:hover``
+*  ` {``
+*       `-webkit-animation: swing 1s ease;``
+*       `animation: swing 1s ease;``
+*       `-webkit-animation-iteration-count: 1;``
+*       `animation-iteration-count: 1;``
+*   `}``
 
 
 ***
